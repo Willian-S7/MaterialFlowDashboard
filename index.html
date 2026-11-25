@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/77b4cbcbcc.js" crossorigin="anonymous"></script>
+    <title>MaterialFlow Dashboard</title>
+</head>
+<body>
+    <div class="app-layout">
+    <aside class="sidebar">
+        <div id="materialflow_titulo">
+            <i class="fa-solid fa-cubes"></i>
+            <h2>MaterialFlow</h2>
+        </div>
+        <ul id="sidebar_itens">
+            <li class="sidebar__item">
+                <a href="#">
+                    <i class="fa-solid fa-desktop"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li class="sidebar__item">
+                <a href="#">
+                    <i class="fa-solid fa-box-open"></i>
+                    <span>Materiais</span>
+                </a>
+            </li>
+
+            <li class="sidebar__item">
+                <a href="#">
+                    <i class="fa-solid fa-file-contract"></i>
+                    <span>Requisições</span>
+                </a>
+            </li>
+
+            <li class="sidebar__item">
+                <a href="#">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Equipe</span>
+                </a>
+            </li>
+
+            <li class="sidebar__item">
+                <a href="#">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>Relatórios</span>
+                </a>
+            </li>
+        </ul>
+        <div id="configuracoes">
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+                <span>Configurações</span>
+            </a>
+        </div>
+    </aside>
+
+    <div class="app-content">
+        <header class="topbar">
+            <h2>Painel administrativo</h2>
+            <div class="topbar-actions">
+                <div class="barra-topo">
+                    <button type="button" class="notificacao" aria-label="Notificações" aria-expanded="false" aria-controls="dropdown-notif">
+                        <img src="images/notificacao.svg" alt="">
+                    <span class="contador">3</span>
+                    </button>
+
+                    <div id="dropdown-notif" class="dropdown">
+                        <p><strong>Notificações</strong></p>
+                        <ul>
+                            <li>Nova mensagem recebida</li>
+                            <li>Seu pedido foi enviado</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <button type="button" class="perfil" aria-expanded="false" aria-controls="dropdown-perfil">
+                        <img src="images/perfil-icon.png" alt="foto do usuario" class="avatar">
+                        <span>Pedro Silva</span>
+                    </button>
+
+                    <ul id="dropdown-perfil" class="dropdown">
+                        <li><a href="/perfil">Meu perfil</a></li>
+                        <li><a href="/sair">Sair</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <main class="main-content">
+            <div class="dashboard--topo">
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Acompanhe suas operações</p>
+                </div>
+                <button class="btn--requisicao">+ Nova requisição</button>
+            </div>
+
+            <section class="dashboard--cards">
+                <div class="card">
+                    <div class="card--interno">
+                    <p>Total de materiais</p>
+                    <h3>1.248</h3>
+                    </div>
+                    <img src="images/cubo.svg" alt="">
+                </div>
+
+                <div class="card">
+                    <div class="card--interno">
+                    <p>Requisições</p>
+                    <h3>326</h3>
+                    </div>
+                    <img src="images/correto.svg" alt="">
+                </div>
+
+                <div class="card">
+                    <div class="card--interno">
+                    <p>Total de materiais</p>
+                    <h3>24</h3>
+                    </div>
+                    <img src="images/relogio.svg" alt="">
+                </div>
+
+                <div class="card">
+                    <div class="card--interno">
+                    <p>Total de materiais</p>
+                    <h3>302</h3>
+                    </div>
+                    <img src="images/prancheta.svg" alt="">
+                    
+                </div>
+            </section>
+
+            <section class="requisicoes--recentes">
+                <div class="requisicoes--header">
+                    <div class="requisicoes--interno">
+                        <h3>Requisições recentes</h3>
+                        <p>Últimas solicitações cadastradas</p>
+                    </div>
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <table class="tabela">
+                    <thead class="tabela--topo">
+                        <tr>
+                            <th>ID</th>
+                            <th>Material</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1042</td>
+                            <td>Notebook Dell</td>
+                            <td><span class="status--concluido">Concluído</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1041</td>
+                            <td>Notebook Dell</td>
+                            <td><span class="status--pendente">Pendente</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1040</td>
+                            <td>Notebook Dell</td>
+                            <td><span class="status--concluido">Concluído</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1039</td>
+                            <td>Notebook Dell</td>
+                            <td><span class="status--cancelado">Cancelado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="#">Ver todas as requisições</a>
+            </section>
+        </main>
+    </div>
+    </div>
+</body>
+</html>
