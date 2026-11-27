@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <script src="https://kit.fontawesome.com/77b4cbcbcc.js" crossorigin="anonymous"></script>
     <title>MaterialFlow Dashboard</title>
 </head>
@@ -15,7 +16,7 @@
             <h2>MaterialFlow</h2>
         </div>
         <ul id="sidebar_itens">
-            <li class="sidebar__item">
+            <li class="sidebar__item" id="dashboard">
                 <a href="#">
                     <i class="fa-solid fa-desktop"></i>
                     <span>Dashboard</span>
@@ -23,28 +24,28 @@
             </li>
 
             <li class="sidebar__item">
-                <a href="#">
-                    <i class="fa-solid fa-box-open"></i>
+                <a href="#" id="materiais">
+                    <i class="fa-solid fa-box-open" ></i>
                     <span>Materiais</span>
                 </a>
             </li>
 
             <li class="sidebar__item">
-                <a href="#">
+                <a href="#" id="requisicoes">
                     <i class="fa-solid fa-file-contract"></i>
                     <span>Requisições</span>
                 </a>
             </li>
 
             <li class="sidebar__item">
-                <a href="#">
+                <a href="#" id="equipe">
                     <i class="fa-solid fa-users"></i>
                     <span>Equipe</span>
                 </a>
             </li>
 
             <li class="sidebar__item">
-                <a href="#">
+                <a href="#" id="relatorios">
                     <i class="fa-solid fa-chart-column"></i>
                     <span>Relatórios</span>
                 </a>
@@ -103,7 +104,7 @@
                 <div class="card">
                     <div class="card--interno">
                     <p>Total de materiais</p>
-                    <h3>1.248</h3>
+                    <h3>0</h3>
                     </div>
                     <img src="images/cubo.svg" alt="">
                 </div>
@@ -111,26 +112,25 @@
                 <div class="card">
                     <div class="card--interno">
                     <p>Requisições</p>
-                    <h3>326</h3>
+                    <h3>0</h3>
                     </div>
-                    <img src="images/correto.svg" alt="">
+                    <img src="images/prancheta.svg" alt="">
                 </div>
 
                 <div class="card">
                     <div class="card--interno">
-                    <p>Total de materiais</p>
-                    <h3>24</h3>
+                    <p>Requisições pendentes</p>
+                    <h3>0</h3>
                     </div>
                     <img src="images/relogio.svg" alt="">
                 </div>
 
                 <div class="card">
                     <div class="card--interno">
-                    <p>Total de materiais</p>
-                    <h3>302</h3>
+                    <p>Requisições concluídas</p>
+                    <h3>0</h3>
                     </div>
-                    <img src="images/prancheta.svg" alt="">
-                    
+                    <img src="images/correto.svg" alt="">
                 </div>
             </section>
 
@@ -147,11 +147,12 @@
                         <tr>
                             <th>ID</th>
                             <th>Material</th>
+                            <th>Quantidade</th>
                             <th>Status</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
+                        <!-- <tr>
                             <td>#1042</td>
                             <td>Notebook Dell</td>
                             <td><span class="status--concluido">Concluído</span></td>
@@ -170,7 +171,7 @@
                             <td>#1039</td>
                             <td>Notebook Dell</td>
                             <td><span class="status--cancelado">Cancelado</span></td>
-                        </tr>
+                        </tr> -->
                     </tbody>
                 </table>
                 <a href="#">Ver todas as requisições</a>
