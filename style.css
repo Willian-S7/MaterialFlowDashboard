@@ -11,7 +11,10 @@
     background: linear-gradient(to bottom right, #023a9c, #17243B);
     width: 240px;
     flex-shrink: 0;
-    min-height: 100vh;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    overflow-y: auto;
     color: white;
     padding: 24px 16px;
     display: flex;
@@ -371,4 +374,103 @@ body {
 
 .dropdown li:hover {
     background-color: #F1F5F9;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-overlay.ativo {
+    display: flex;
+}
+
+.modal-content {
+    background-color: #FFFFFF;
+    width: 90%;
+    max-width: 450px;
+    padding: 24px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-head h2 {
+    font-size: 22px;
+    margin: 0;
+    color: #17243B;
+}
+
+.modal-fechar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.modal-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.modal-body div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.modal-body label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.modal-body input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DBE3ED;
+    border-radius: 8px;
+}
+
+.modal-footer div {
+    display: flex;
+    justify-content: end;
+    gap: 12px;
+}
+
+.modal-cancelar {
+    background-color: #F1F5F9;
+    color: #334155;
+}
+
+.modal-cadastrar {
+    background-color: #2563EB;
+    color: white;
+}
+
+.modal-footer button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#btn-ordenar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: #17243B;
 }

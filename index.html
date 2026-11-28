@@ -140,7 +140,9 @@
                         <h3>Requisições recentes</h3>
                         <p>Últimas solicitações cadastradas</p>
                     </div>
-                    <i class="fa-solid fa-layer-group"></i>
+                    <button type="button" id="btn-ordenar">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </button>
                 </div>
                 <table class="tabela">
                     <thead class="tabela--topo">
@@ -152,32 +154,41 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- <tr>
-                            <td>#1042</td>
-                            <td>Notebook Dell</td>
-                            <td><span class="status--concluido">Concluído</span></td>
-                        </tr>
-                        <tr>
-                            <td>#1041</td>
-                            <td>Notebook Dell</td>
-                            <td><span class="status--pendente">Pendente</span></td>
-                        </tr>
-                        <tr>
-                            <td>#1040</td>
-                            <td>Notebook Dell</td>
-                            <td><span class="status--concluido">Concluído</span></td>
-                        </tr>
-                        <tr>
-                            <td>#1039</td>
-                            <td>Notebook Dell</td>
-                            <td><span class="status--cancelado">Cancelado</span></td>
-                        </tr> -->
+                        
                     </tbody>
                 </table>
                 <a href="#">Ver todas as requisições</a>
             </section>
         </main>
     </div>
+    </div>
+
+    <div class="modal-overlay">
+        <form class="modal-content">
+            <div class="modal-head">
+                <h2>Nova requisição</h2>
+                <button type="button" class="modal-fechar">X</button>
+            </div>
+
+            <div class="modal-body">
+                <div>
+                    <label for="material">Material</label>
+                    <input type="text" id="material" placeholder="informe o material" required>
+                </div>
+            
+                <div>
+                    <label for="quantidade">Quantidade</label>
+                    <input type="number" id="quantidade"  placeholder="informe a quantidade" required>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <div>
+                    <button type="button" class="modal-cancelar">Cancelar</button>
+                    <button type="submit" class="modal-cadastrar">Cadastrar</button>
+                </div>
+            </div>
+        </form>
     </div>
 </body>
 </html>
